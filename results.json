@@ -1,0 +1,50 @@
+{
+  "problem": "phonon-dos-heat-envelope-baseline",
+  "benchmark": {
+    "Theta_D_K": 300.0,
+    "omega_E_meV": 8.0,
+    "w_E": 0.15,
+    "gamma_n_true_mJ_molK2": 10.0,
+    "T_c_K": 10.0,
+    "true_m1_K": 205.175421744,
+    "true_m2_K2": 47192.78247165512,
+    "fit_window_K": [
+      12.0,
+      30.0
+    ],
+    "entropy_window_K": [
+      2.0,
+      20.0
+    ]
+  },
+  "Delta_S_true_mJ_molK": 194.29999999999998,
+  "polynomial_fit": {
+    "gamma_n_poly_mJ_molK2": -10.739530796982097,
+    "Delta_S_poly_mJ_molK": -77.95862962125284,
+    "bias_mJ_molK": -272.2586296212528
+  },
+  "lp_tier1_cp_only": {
+    "n_omega": 120,
+    "d_omega_K": 3.0,
+    "Delta_S_LP_lower_mJ_molK": -145.8566959271211,
+    "Delta_S_LP_upper_mJ_molK": 279.9317811107693,
+    "disc_bound_lower_mJ_molK": 28.579276989488374,
+    "disc_bound_upper_mJ_molK": 17.739388015878443,
+    "gamma_n_at_lower_mJ_molK2": 0.0,
+    "gamma_n_at_upper_mJ_molK2": 16.76287115933894,
+    "dual_gap_max": 3.744287369045196e-08,
+    "dual_viol_max": 7.275957614183426e-12
+  },
+  "lp_tier2_with_ins_moments": {
+    "n_omega": 120,
+    "d_omega_K": 3.0,
+    "Delta_S_LP_lower_mJ_molK": -144.8741093017229,
+    "Delta_S_LP_upper_mJ_molK": 279.77090344118795,
+    "disc_bound_lower_mJ_molK": 28.57892184729958,
+    "disc_bound_upper_mJ_molK": 17.7484866757864,
+    "gamma_n_at_lower_mJ_molK2": 0.0,
+    "gamma_n_at_upper_mJ_molK2": 16.745296809874684,
+    "dual_gap_max": 5.269890834824764e-08,
+    "dual_viol_max": 7.100986465502501e-13
+  }
+}
