@@ -1,0 +1,44 @@
+electronic entropy of the true state 199.2000, target width 19.9200 mJ/(mol K)
+none             points   eps=0.005    dilation=no  inf in [-143.3767, -143.3766] sup in [284.9655, 284.9656] width in [428.3421, 428.3423] target not reached OK
+anchor           points   eps=0.005    dilation=no  inf in [46.4560, 46.4561] sup in [261.8417, 261.8419] width in [215.3857, 215.3858] target not reached OK
+-2               points   eps=0.005    dilation=no  inf in [98.1582, 98.1583] sup in [284.9655, 284.9656] width in [186.8072, 186.8074] target not reached OK
+1                points   eps=0.005    dilation=no  inf in [-142.3421, -142.3420] sup in [284.9438, 284.9439] width in [427.2858, 427.2860] target not reached OK
+2                points   eps=0.005    dilation=no  inf in [-142.4206, -142.4205] sup in [284.8105, 284.8106] width in [427.2311, 427.2312] target not reached OK
+anchor+-2        points   eps=0.005    dilation=no  inf in [125.0669, 125.0670] sup in [240.9712, 240.9713] width in [115.9042, 115.9043] target not reached OK
+anchor+1         points   eps=0.005    dilation=no  inf in [46.6391, 46.6392] sup in [261.7875, 261.7876] width in [215.1484, 215.1485] target not reached OK
+anchor+2         points   eps=0.005    dilation=no  inf in [46.6409, 46.6410] sup in [261.6604, 261.6605] width in [215.0195, 215.0196] target not reached OK
+-2+1             points   eps=0.005    dilation=no  inf in [130.2306, 130.2307] sup in [284.9438, 284.9439] width in [154.7131, 154.7132] target not reached OK
+-2+2             points   eps=0.005    dilation=no  inf in [133.8286, 133.8287] sup in [284.8105, 284.8106] width in [150.9818, 150.9820] target not reached OK
+1+2              points   eps=0.005    dilation=no  inf in [-142.3421, -142.3420] sup in [284.8105, 284.8106] width in [427.1526, 427.1527] target not reached OK
+anchor+-2+1      points   eps=0.005    dilation=no  inf in [163.1581, 163.1582] sup in [234.3467, 234.3468] width in [71.1885, 71.1886] target not reached OK
+anchor+-2+2      points   eps=0.005    dilation=no  inf in [166.0181, 166.0182] sup in [233.3779, 233.3780] width in [67.3598, 67.3599] target not reached OK
+anchor+1+2       points   eps=0.005    dilation=no  inf in [46.6409, 46.6410] sup in [261.6604, 261.6605] width in [215.0195, 215.0196] target not reached OK
+-2+1+2           points   eps=0.005    dilation=no  inf in [133.8286, 133.8287] sup in [284.8105, 284.8106] width in [150.9818, 150.9820] target not reached OK
+anchor+-2+1+2    points   eps=0.005    dilation=no  inf in [166.0181, 166.0182] sup in [233.3779, 233.3780] width in [67.3598, 67.3599] target not reached OK
+none             points   eps=0.005    dilation=yes inf in [-143.5420, -143.5419] sup in [285.0405, 285.0406] width in [428.5824, 428.5825] target not reached OK
+anchor           points   eps=0.005    dilation=yes inf in [46.3991, 46.3992] sup in [261.9176, 261.9177] width in [215.5184, 215.5186] target not reached OK
+-2               points   eps=0.005    dilation=yes inf in [96.8031, 96.8033] sup in [285.0405, 285.0406] width in [188.2373, 188.2374] target not reached OK
+1                points   eps=0.005    dilation=yes inf in [-142.5248, -142.5247] sup in [285.0260, 285.0261] width in [427.5507, 427.5508] target not reached OK
+2                points   eps=0.005    dilation=yes inf in [-142.5990, -142.5989] sup in [284.8930, 284.8931] width in [427.4920, 427.4921] target not reached OK
+anchor+-2        points   eps=0.005    dilation=yes inf in [123.7927, 123.7929] sup in [241.1144, 241.1145] width in [117.3216, 117.3217] target not reached OK
+anchor+1         points   eps=0.005    dilation=yes inf in [46.5757, 46.5758] sup in [261.8713, 261.8714] width in [215.2956, 215.2957] target not reached OK
+anchor+2         points   eps=0.005    dilation=yes inf in [46.5786, 46.5787] sup in [261.7443, 261.7445] width in [215.1657, 215.1658] target not reached OK
+-2+1             points   eps=0.005    dilation=yes inf in [130.0290, 130.0291] sup in [285.0260, 285.0261] width in [154.9969, 154.9970] target not reached OK
+-2+2             points   eps=0.005    dilation=yes inf in [133.6103, 133.6104] sup in [284.8930, 284.8931] width in [151.2827, 151.2828] target not reached OK
+1+2              points   eps=0.005    dilation=yes inf in [-142.5248, -142.5247] sup in [284.8930, 284.8931] width in [427.4177, 427.4179] target not reached OK
+anchor+-2+1      points   eps=0.005    dilation=yes inf in [162.9176, 162.9177] sup in [234.3926, 234.3927] width in [71.4749, 71.4750] target not reached OK
+anchor+-2+2      points   eps=0.005    dilation=yes inf in [165.7540, 165.7541] sup in [233.4334, 233.4335] width in [67.6793, 67.6794] target not reached OK
+anchor+1+2       points   eps=0.005    dilation=yes inf in [46.5786, 46.5787] sup in [261.7443, 261.7445] width in [215.1657, 215.1658] target not reached OK
+-2+1+2           points   eps=0.005    dilation=yes inf in [133.6103, 133.6104] sup in [284.8930, 284.8931] width in [151.2827, 151.2828] target not reached OK
+anchor+-2+1+2    points   eps=0.005    dilation=yes inf in [165.7540, 165.7541] sup in [233.4334, 233.4335] width in [67.6793, 67.6794] target not reached OK
+none             interval eps=5e-3     dilation=no  inf in [-141.7075, -141.6790] sup in [284.8522, 284.8650] width in [426.5312, 426.5725] target not reached OK
+none             interval eps=1e-4     dilation=no  inf in [-70.1565, -70.1456] sup in [258.1257, 258.1296] width in [328.2713, 328.2860] target not reached OK
+none             interval eps=1e-6     dilation=no  inf in [-17.7934, -17.7862] sup in [239.9024, 239.9055] width in [257.6886, 257.6989] target not reached OK
+none             interval eps=1e-8     dilation=no  inf in [158.7304, 158.7427] sup in [228.0115, 228.0133] width in [69.2688, 69.2828] target not reached OK
+none             interval eps=1e-9     dilation=no  inf in [178.4822, 178.4867] sup in [220.5180, 220.5205] width in [42.0313, 42.0382] target not reached OK
+none             interval eps=1.8e-10  dilation=no  inf in [191.6585, 191.6627] sup in [211.1684, 211.1741] width in [19.5058, 19.5156] target reached OK
+1+2              interval eps=2e-10    dilation=no  inf in [191.2124, 191.2170] sup in [211.7805, 211.7867] width in [20.5635, 20.5742] target not reached OK
+-2+1+2           interval eps=3e-10    dilation=no  inf in [191.7276, 191.7793] sup in [214.6592, 214.7462] width in [22.8800, 23.0186] target not reached OK
+anchor           interval eps=4e-9     dilation=no  inf in [187.1791, 187.1881] sup in [206.1698, 206.1712] width in [18.9818, 18.9920] target reached OK
+anchor+1+2       interval eps=5e-9     dilation=no  inf in [185.0454, 185.0562] sup in [206.3633, 206.3647] width in [21.3071, 21.3192] target not reached OK
+anchor+-2+1+2    interval eps=8e-9     dilation=no  inf in [186.5380, 186.5502] sup in [206.8249, 206.8266] width in [20.2748, 20.2886] target not reached OK

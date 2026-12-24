@@ -1,0 +1,34 @@
+{
+  "units": "K for frequencies (hbar omega / k_B) and temperatures, mJ/(mol K) for heat capacities and entropies",
+  "gas_constant": "8314.46261815324",
+  "omega_max": "360",
+  "true_state": {
+    "debye_weight": "0.85",
+    "debye_temperature": "300",
+    "mode_weight": "0.15",
+    "mode_frequency": "92.83614496",
+    "gamma_n": "10",
+    "T_c": "10"
+  },
+  "entropy_window": ["2", "20"],
+  "calorimetry_temperatures": ["12", "14", "16", "18", "20", "22", "24", "26", "28", "30"],
+  "calorimetry_interval": ["12", "30"],
+  "calorimetry_tolerance": "0.005",
+  "anchor_cutoff": "30",
+  "tolerances": {"anchor": "0.02", "-2": "0.02", "1": "0.02", "2": "0.02"},
+  "dilation_allowance": {
+    "12": "0.006283",
+    "14": "0.019325",
+    "16": "0.050364",
+    "18": "0.112149",
+    "20": "0.219489",
+    "22": "0.388401",
+    "24": "0.635946",
+    "26": "0.980426",
+    "28": "1.441546",
+    "30": "2.040336",
+    "entropy_window": "0.034"
+  },
+  "constraints": ["anchor", "-2", "1", "2"],
+  "target_fraction": "0.1"
+}
